@@ -1886,17 +1886,16 @@ h1, h2, h3, h4 {
 /* ── M-Pesa Donate styles ───────────────────────────────────────── */
 .mpesa-btn {
   display: flex;
-  flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 6px;
-  padding: 0.75rem 1rem;
+  padding: 1rem;
 }
 
 .mpesa-btn-logo {
-  height: 28px;
+  height: 36px;
   width: auto;
   object-fit: contain;
+  display: block;
 }
 
 .mpesa-btn.active {
@@ -1904,8 +1903,8 @@ h1, h2, h3, h4 {
   background-color: hsla(122, 39%, 49%, 0.06);
 }
 
-.mpesa-btn.active .mpesa-btn-logo {
-  filter: none;
+.mpesa-btn:hover {
+  border-color: #4CAF50;
 }
 
 .stk-mpesa-logo {

@@ -179,9 +179,9 @@ export default function Donate() {
                       type="button"
                       className={`payment-method-btn mpesa-btn ${method === 'mpesa' ? 'active' : ''}`}
                       onClick={() => setMethod('mpesa')}
+                      aria-label="Pay with M-Pesa"
                     >
                       <img src="/mpesa_logo.png" alt="M-Pesa" className="mpesa-btn-logo" />
-                      <span>STK Push</span>
                     </button>
                     <button
                       type="button"
